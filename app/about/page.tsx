@@ -1,7 +1,7 @@
-const Page = () => {
+const About = () => {
   return <div>
     <h1>About</h1>
   </div>;
 };
 
-export default Page;
+export default About;
